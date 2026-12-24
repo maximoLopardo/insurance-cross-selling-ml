@@ -1,0 +1,12 @@
+# Datasets & Kaggle submissions
+*.csv
+data/
+submissions/
+
+# Jupyter & Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
